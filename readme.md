@@ -11,7 +11,7 @@ This comes with it's own themed icons, feel free to delete the icons folder and 
 1. Extract the complete `Portal Refind Theme.zip`
    at `~/boot/efi/EFI/refind` (or wherever your refind is located...),
 
-[I recommend making a /portalTheme folder to keep organized in case you want to revert or change themes later!]
+   _I recommend making a_ `/portalTheme` _folder to keep organized in case you want to revert or change themes later!_
 
 2. Back at our refind root, open `refind.conf`
 
